@@ -1,0 +1,6 @@
+phrase_text,source,notes
+washing machine,example,single-token head in GPT-2
+coffee machine,example,single-token head baseline example
+red herring,example,multi-token head in GPT-2
+dish washer,example,multi-token head example
+hot dog,example,single-token head example

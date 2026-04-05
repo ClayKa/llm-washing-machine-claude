@@ -1,0 +1,11 @@
+phrase_text,pmi,priming_logprob_diff,is_single_token_head,head_num_tokens,evaluation_type,phrase_family
+billboard hot,11.428486,-3.832709312438965,True,1,single_token_sequence,named_or_lexical_phrase
+entertainment weekly,12.287188,-1.3607540130615234,True,1,single_token_sequence,named_or_lexical_phrase
+long tons,10.044392,-1.2805109024047852,True,1,single_token_sequence,named_or_lexical_phrase
+final fantasy,10.548704,0.5139865875244141,True,1,single_token_sequence,named_or_lexical_phrase
+critical reception,10.729069,0.5702142715454102,True,1,single_token_sequence,named_or_lexical_phrase
+studio album,8.723294,0.6109857559204102,True,1,single_token_sequence,named_or_lexical_phrase
+great britain,9.215334,0.7855677604675293,False,3,multi_token_sequence,named_or_lexical_phrase
+tag team,10.313799,1.4793643951416016,True,1,single_token_sequence,named_or_lexical_phrase
+soviet union,11.059230,1.5686993598937988,True,1,single_token_sequence,named_or_lexical_phrase
+new zealand,9.363860,1.5931997299194336,False,2,multi_token_sequence,named_or_lexical_phrase

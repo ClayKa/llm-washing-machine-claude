@@ -1,0 +1,11 @@
+phrase_text,pmi,priming_logprob_diff,is_single_token_head,head_num_tokens,evaluation_type,phrase_family
+despite his,3.929668,4.5604071617126465,True,1,single_token_sequence,other
+they had,4.326199,4.231744289398193,True,1,single_token_sequence,syntactic_template
+could have,5.354518,3.9276034832000732,True,1,single_token_sequence,syntactic_template
+because they,5.125774,3.8103604316711426,True,1,single_token_sequence,syntactic_template
+they have,4.129201,3.7576050758361816,True,1,single_token_sequence,syntactic_template
+have had,2.194447,3.7350239753723145,True,1,single_token_sequence,syntactic_template
+first time,5.157858,3.6632957458496094,True,1,single_token_sequence,other
+also known,5.539255,3.5762481689453125,True,1,single_token_sequence,other
+when they,4.746407,3.410280227661133,True,1,single_token_sequence,syntactic_template
+may not,3.490753,3.3795268535614014,True,1,single_token_sequence,syntactic_template

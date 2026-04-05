@@ -1,0 +1,11 @@
+phrase_text,pmi,priming_logprob_diff,is_single_token_head,head_num_tokens,evaluation_type,phrase_family
+san francisco,12.663622,14.587167263031006,False,2,multi_token_sequence,named_or_lexical_phrase
+los angeles,13.176512,14.23753372207284,False,2,multi_token_sequence,named_or_lexical_phrase
+puerto rico,14.763343,12.558817386627197,False,2,multi_token_sequence,named_or_lexical_phrase
+prime minister,12.531775,9.32876867055893,True,1,single_token_sequence,named_or_lexical_phrase
+tropical cyclone,10.881912,8.799606814980507,False,2,multi_token_sequence,named_or_lexical_phrase
+hong kong,14.716557,8.256420612335205,False,2,multi_token_sequence,named_or_lexical_phrase
+supreme court,11.450148,7.11985582113266,True,1,single_token_sequence,named_or_lexical_phrase
+carried out,8.558817,6.608597934246063,True,1,single_token_sequence,named_or_lexical_phrase
+united states,10.262054,6.517823338508606,True,1,single_token_sequence,named_or_lexical_phrase
+tropical storm,10.224356,6.3334386348724365,True,1,single_token_sequence,named_or_lexical_phrase

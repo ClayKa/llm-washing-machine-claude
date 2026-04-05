@@ -1,0 +1,11 @@
+phrase_text,pmi,priming_logprob_diff,is_single_token_head,head_num_tokens,evaluation_type,phrase_family
+puerto rico,14.763343,12.558817386627197,False,2,multi_token_sequence,named_or_lexical_phrase
+hong kong,14.716557,8.256420612335205,False,2,multi_token_sequence,named_or_lexical_phrase
+los angeles,13.176512,14.23753372207284,False,2,multi_token_sequence,named_or_lexical_phrase
+wind shear,13.072080,4.830187082290649,False,2,multi_token_sequence,named_or_lexical_phrase
+san francisco,12.663622,14.587167263031006,False,2,multi_token_sequence,named_or_lexical_phrase
+san diego,12.618802,5.973830223083496,False,2,multi_token_sequence,named_or_lexical_phrase
+prime minister,12.531775,9.32876867055893,True,1,single_token_sequence,named_or_lexical_phrase
+rolling stone,12.298574,4.895581245422363,True,1,single_token_sequence,named_or_lexical_phrase
+entertainment weekly,12.287188,-1.3607540130615234,True,1,single_token_sequence,named_or_lexical_phrase
+science fiction,12.222242,6.144594192504883,True,1,single_token_sequence,named_or_lexical_phrase

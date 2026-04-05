@@ -1,0 +1,25 @@
+phrase_text,pmi,priming_logprob_diff,is_single_token_head,manual_review_label,selection_group,why_selected
+prime minister,12.531775,9.32876867055893,True,institutional_or_title,trend_example,Very high PMI and very strong continuation gain for a title phrase.
+united states,10.262054,6.517823338508606,True,named_entity,trend_example,Classic high-PMI geopolitical phrase with strong continuation gain.
+tropical storm,10.224356,6.3334386348724365,True,lexicalized_phrase,trend_example,Lexicalized weather phrase that scores high on both PMI and gain.
+civil war,9.279629,6.219363689422607,True,lexicalized_phrase,trend_example,Canonical lexicalized historical phrase with strong continuation gain.
+carried out,8.558817,6.608597934246063,True,ambiguous_or_other,trend_example,High-gain verbal collocation that behaves like a fixed phrase.
+tropical depression,10.741238,5.939016342163086,True,lexicalized_phrase,trend_example,High-PMI meteorological phrase with strong positive gain.
+long tons,10.044392,-1.2805109024047852,True,ambiguous_or_other,counterexample_high_pmi_low_priming,"Very high PMI but negative continuation gain, making it a strong mismatch case."
+york times,8.581938,-0.18603229522705078,True,ambiguous_or_other,counterexample_high_pmi_low_priming,Truncated-looking phrase with high PMI but almost no gain.
+final fantasy,10.548704,0.5139865875244141,True,lexicalized_phrase,counterexample_high_pmi_low_priming,High-PMI named franchise phrase with surprisingly weak gain.
+studio album,8.723294,0.6109857559204102,True,lexicalized_phrase,counterexample_high_pmi_low_priming,Phrase-like music term with high PMI but low gain.
+united kingdom,9.744602,3.328153610229492,True,named_entity,counterexample_high_pmi_low_priming,Named entity with high PMI but much weaker gain than similar country names.
+air force,9.332853,3.2066993713378906,True,institutional_or_title,counterexample_high_pmi_low_priming,Institutional phrase with high PMI but only modest continuation gain.
+they had,4.326199,4.231744289398193,True,syntactic_template,counterexample_low_or_mid_pmi_high_priming,Low-to-mid PMI but high gain suggests a strong syntactic continuation effect.
+they have,4.129201,3.7576050758361816,True,syntactic_template,counterexample_low_or_mid_pmi_high_priming,"Low-to-mid PMI with high gain, consistent with grammatical templating."
+have had,2.194447,3.7350239753723145,True,syntactic_template,counterexample_low_or_mid_pmi_high_priming,Low PMI but high gain from an auxiliary-template continuation.
+which they,3.289937,3.1877846717834473,True,syntactic_template,counterexample_low_or_mid_pmi_high_priming,Template-like relative-clause continuation with high gain.
+which she,3.216776,3.0444583892822266,True,syntactic_template,counterexample_low_or_mid_pmi_high_priming,Another syntactic-template continuation with strong gain despite low PMI.
+first time,5.157858,3.6632957458496094,True,ambiguous_or_other,counterexample_low_or_mid_pmi_high_priming,Moderate PMI and strong gain make it a useful mixed lexical/template case.
+los angeles,13.176512,14.23753372207284,False,named_entity,multi_token_case,Multi-token head named entity with extremely strong sequence gain.
+san francisco,12.663622,14.587167263031006,False,named_entity,multi_token_case,Multi-token head named entity and one of the strongest overall examples.
+new york,9.166023,2.693031966686249,False,named_entity,multi_token_case,Multi-token place name with weaker gain than other city names.
+new zealand,9.363860,1.5931997299194336,False,named_entity,multi_token_case,Multi-token country name that is phrase-like but not maximally primed.
+north america,9.092933,4.220290422439575,False,named_entity,multi_token_case,Multi-token region name with moderate-to-strong gain.
+tropical cyclone,10.881912,8.799606814980507,False,lexicalized_phrase,multi_token_case,Multi-token lexicalized weather phrase with very strong gain.
